@@ -26,5 +26,7 @@ This is [an example](http://example.com/ "Title") inline link.
 - - - 
 ## Automatic Links
 <https://github.com/>.
+## Images
+![default](https://user-images.githubusercontent.com/30275961/28349526-e9cdc71a-6c75-11e7-8fc9-6cfa1c9cc47d.jpg)
 
 
